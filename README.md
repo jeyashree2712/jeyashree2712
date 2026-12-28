@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Jeya Shree 👋
 
-<!--
-**jeyashree2712/jeyashree2712** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd Year IT Student at Sethu Institute of Technology
+📍 Tuticorin, Tamil Nadu, India
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- SQL
+- Data Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Building useful projects
+- Learning new technologies
