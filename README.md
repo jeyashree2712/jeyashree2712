@@ -1,6 +1,7 @@
 # Hi, I'm Jeya Shree 👋
 
 3rd Year IT Student at Sethu Institute of Technology
+
 📍 Tuticorin, Tamil Nadu, India
 
 ## Skills
